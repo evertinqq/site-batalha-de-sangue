@@ -1,2 +1,3 @@
-# site-batalha-de-sangue
-Site do jogo Batalha de Sangue
+# Batalha de Sangue
+
+Site do jogo: https://www.batalhadesangue.com.br
